@@ -11,8 +11,8 @@
 We build software around how a business actually works:
 
 - clear scope,
-- a cost you can understand,
-- and a return you can measure.
+- understandable costs,
+- and a measured return.
 
 An experienced **team leads the work**, backed by battle-tested processes and well-conducted AI. ✨
 
