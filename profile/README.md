@@ -8,12 +8,6 @@
 
 </div>
 
-We build software around how a business actually works:
-
-- clear scope,
-- understandable costs,
-- and a measured return.
-
 An experienced **team leads the work**, backed by battle-tested processes and well-conducted AI. ✨
 
 **Drop SaaS you barely use, get tailor-made, private software you actually need**. ✂️
@@ -25,4 +19,4 @@ Want to learn more? Stay in touch! ☎️
 
 ---
 
-We are the **team behind** [DocLayer](https://doclayer.dev): a **Smart Content Framework** on top of [Nuxt](https://nuxt.com).
+We are the **team behind** [DocLayer](https://doclayer.dev): The **Smart Content Framework** on top of [Nuxt](https://nuxt.com).
