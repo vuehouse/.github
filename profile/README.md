@@ -14,9 +14,9 @@ An experienced **team leads the work**, backed by battle-tested processes and we
 
 Want to learn more? Stay in touch! ☎️
 
-| 📧 [Contact](hello@vue.house) | 🌐 [Website](https://vue.house) | 📫 [Newsletter](https://vuehouse.substack.com) |
+| 📧 [Contact](mailto:hello@vue.house) | 🌐 [Website](https://vue.house) | 📫 [Newsletter](https://vuehouse.substack.com) |
 | ----------------------------- | ------------------------------- | ---------------------------------------------- |
 
 ---
 
-We are the **team behind** [DocLayer](https://doclayer.dev): The **Smart Content Framework** on top of [Nuxt](https://nuxt.com).
+We are the **team behind** [DocLayer](https://doclayer.dev): The **Smart Content Framework** powered by [Nuxt](https://nuxt.com).
