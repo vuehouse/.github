@@ -6,17 +6,11 @@
 
 ---
 
-</div>
-
-An experienced **team leads the work**, backed by battle-tested processes and well-conducted AI. ✨
-
-**Drop SaaS you barely use, get tailor-made, private software you actually need**. ✂️
-
-Want to learn more? Stay in touch! ☎️
-
-| 📧 [Contact](mailto:hello@vue.house) | 🌐 [Website](https://vue.house) | 📫 [Newsletter](https://vuehouse.substack.com) |
-| ----------------------------- | ------------------------------- | ---------------------------------------------- |
+We are the **team behind** [DocLayer](https://doclayer.dev): The **Smart Content Framework** powered by [Nuxt](https://nuxt.com).
 
 ---
 
-We are the **team behind** [DocLayer](https://doclayer.dev): The **Smart Content Framework** powered by [Nuxt](https://nuxt.com).
+[Contact](mailto:hello@vue.house) • [Calendar](https://calendar.app.google/MUDkFqqCs3VTuR7n7) • [Website](https://vue.house) • [Newsletter](https://vuehouse.substack.com)
+
+</div>
+
